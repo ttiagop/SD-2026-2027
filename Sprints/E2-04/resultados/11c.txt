@@ -1,0 +1,71 @@
+ArquivoCheck — líder: /root/ens/r/11c/lider | réplicas: A, B, C, D | R=3
+
+== 1. Durabilidade ==
+registos.log final: 960 registos (LSN 1..960)
+(sem execução de referência em lider/referencia; compara-se só a continuidade do log final)
+LSN em falta no log final: nenhum
+
+== 2. Replicação final ==
+Chunks no catálogo: 19
+Chunks com menos de R cópias (de facto): 0
+Chunks com exatamente R cópias (de facto): 19
+Chunks com mais de R cópias (de facto): 0
+Chunks em que o catálogo difere das pastas: 0
+Chunks nas réplicas que o catálogo não conhece: 0
+Cópias com hash diferente do chunkId (adulteradas): 0
+  f513ec4565e8 LSN 1-60: de facto [A, C, D] | catálogo [A, C, D]
+  d6ddc47d036f LSN 61-110: de facto [A, C, D] | catálogo [A, C, D]
+  1d4b1fd81932 LSN 111-160: de facto [A, C, D] | catálogo [A, C, D]
+  21d8a1675a34 LSN 161-210: de facto [A, C, D] | catálogo [A, C, D]
+  912056819ea6 LSN 211-260: de facto [A, C, D] | catálogo [A, C, D]
+  ba547f85f1e8 LSN 261-310: de facto [A, C, D] | catálogo [A, C, D]
+  d7965d3f6ea6 LSN 311-360: de facto [A, C, D] | catálogo [A, C, D]
+  19c081b9665b LSN 361-410: de facto [A, C, D] | catálogo [A, C, D]
+  fdfc324cf876 LSN 411-460: de facto [A, C, D] | catálogo [A, C, D]
+  7fd683455a08 LSN 461-510: de facto [A, C, D] | catálogo [A, C, D]
+  95c4b0804c1f LSN 511-560: de facto [A, C, D] | catálogo [A, C, D]
+  ead9a5373866 LSN 561-610: de facto [A, C, D] | catálogo [A, C, D]
+  4cdd7a8a770a LSN 611-660: de facto [A, C, D] | catálogo [A, C, D]
+  14e6915fe09a LSN 661-710: de facto [A, C, D] | catálogo [A, C, D]
+  b615300ad0a3 LSN 711-760: de facto [A, B, C] | catálogo [A, B, C]
+  732fff25d91f LSN 761-810: de facto [A, B, C] | catálogo [A, B, C]
+  cf26c1b8c4e2 LSN 811-860: de facto [A, B, C] | catálogo [A, B, C]
+  a586531a7354 LSN 861-910: de facto [A, B, C] | catálogo [A, B, C]
+  4d49eca3cc7d LSN 911-960: de facto [A, B, C] | catálogo [A, B, C]
+
+== 3. Ocupação ==
+A      usados     82224 B | quota   8388608 B |   0.98 % | recusas QUOTA: 0
+B      usados     20560 B | quota   2097152 B |   0.98 % | recusas QUOTA: 0
+C      usados     82224 B | quota   4194304 B |   1.96 % | recusas QUOTA: 0
+D      usados     61664 B | quota   6291456 B |   0.98 % | recusas QUOTA: 0
+Ocupação média 1.23 % | desvio-padrão 0.42 pontos percentuais
+
+== 4. Reparações ==
+Falha de A em 1796578172436:
+  MORTA: +28.7 s
+  primeira REPARACAO: +31.8 s
+  último ACK de reparação: +31.8 s (duração desde MORTA: 3.1 s)
+  chunks reparados: 2 (cópias confirmadas: 2)
+Falha de C em 1796578270453:
+  MORTA: +29.7 s
+  primeira REPARACAO: +33.9 s
+  último ACK de reparação: +33.9 s (duração desde MORTA: 4.2 s)
+  chunks reparados: 7 (cópias confirmadas: 7)
+Falha de D em 1796578368467:
+  MORTA: +29.7 s
+  primeira REPARACAO: +30.9 s
+  último ACK de reparação: +30.9 s (duração desde MORTA: 1.3 s)
+  chunks reparados: 14 (cópias confirmadas: 14)
+
+== 5. Zero-knowledge ==
+Textos de registos com mais de 8 caracteres procurados: 360
+Ficheiros das réplicas analisados: 134
+Ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+A          INTEGRIDADE: 0 | POSSE_FALHOU: 1
+C          INTEGRIDADE: 0 | POSSE_FALHOU: 1
+  1796578178227 POSSE_FALHOU f513ec4565e88f3b8a1a59d3240508e9f6e81e4a94043742c83d5a150345f2a0;A;sem-resposta
+  1796578278296 POSSE_FALHOU 1d4b1fd819320d810c6dde27a648349ccbed98fea0a0ab54365ce842e00fcc14;C;sem-resposta
+
+Relatorio gravado em lider/relatorio-arquivo.txt

@@ -1,0 +1,36 @@
+ArquivoCheck — líder: /root/ens/r/F2-falha/lider | réplicas: A, B, C, D | R=3
+
+== 1. Durabilidade ==
+registos.log final: 50 registos (LSN 1..50)
+(sem execução de referência em lider/referencia; compara-se só a continuidade do log final)
+LSN em falta no log final: nenhum
+
+== 2. Replicação final ==
+Chunks no catálogo: 1
+Chunks com menos de R cópias (de facto): 1
+Chunks com exatamente R cópias (de facto): 0
+Chunks com mais de R cópias (de facto): 0
+Chunks em que o catálogo difere das pastas: 0
+Chunks nas réplicas que o catálogo não conhece: 0
+Cópias com hash diferente do chunkId (adulteradas): 0
+  c3d9d54319fd LSN 1-50: de facto [] | catálogo []
+
+== 3. Ocupação ==
+A      usados         0 B | quota   8388608 B |   0.00 % | recusas QUOTA: 0
+B      usados         0 B | quota   2097152 B |   0.00 % | recusas QUOTA: 0
+C      usados         0 B | quota   4194304 B |   0.00 % | recusas QUOTA: 0
+D      usados         0 B | quota   6291456 B |   0.00 % | recusas QUOTA: 0
+Ocupação média 0.00 % | desvio-padrão 0.00 pontos percentuais
+
+== 4. Reparações ==
+(sem falhas.txt)
+
+== 5. Zero-knowledge ==
+Textos de registos com mais de 8 caracteres procurados: 50
+Ficheiros das réplicas analisados: 12
+Ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+Sem eventos INTEGRIDADE nem POSSE_FALHOU.
+
+Relatorio gravado em lider/relatorio-arquivo.txt

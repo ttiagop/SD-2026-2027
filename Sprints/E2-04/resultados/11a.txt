@@ -1,0 +1,46 @@
+ArquivoCheck — líder: /root/ens/r/11a/lider | réplicas: A, B, C, D | R=3
+
+== 1. Durabilidade ==
+registos.log final: 90 registos (LSN 1..90)
+registos.log de referência: 95 registos (LSN 1..95)
+LSN em falta, nunca selados (chunk aberto): 5 [91-95]
+LSN em falta, selados sem DURAVEL (à espera de ACK): 0
+LSN em falta de chunks DURAVEL (registos duráveis perdidos): 0
+LSN com conteúdo diferente do de referência: 0
+=> registos duráveis perdidos: 0
+
+== 2. Replicação final ==
+Chunks no catálogo: 3
+Chunks com menos de R cópias (de facto): 0
+Chunks com exatamente R cópias (de facto): 3
+Chunks com mais de R cópias (de facto): 0
+Chunks em que o catálogo difere das pastas: 0
+Chunks nas réplicas que o catálogo não conhece: 0
+Cópias com hash diferente do chunkId (adulteradas): 0
+  041499b1adba LSN 1-30: de facto [A, C, D] | catálogo [A, C, D]
+  d35758b5b970 LSN 31-60: de facto [A, C, D] | catálogo [A, C, D]
+  c8bcab41c31b LSN 61-90: de facto [A, C, D] | catálogo [A, C, D]
+
+== 3. Ocupação ==
+A      usados     12336 B | quota   8388608 B |   0.15 % | recusas QUOTA: 0
+B      usados         0 B | quota   2097152 B |   0.00 % | recusas QUOTA: 0
+C      usados     12336 B | quota   4194304 B |   0.29 % | recusas QUOTA: 0
+D      usados     12336 B | quota   6291456 B |   0.20 % | recusas QUOTA: 0
+Ocupação média 0.16 % | desvio-padrão 0.11 pontos percentuais
+
+== 4. Reparações ==
+Falha de A em 1796579751521:
+  MORTA: +30.0 s
+  primeira REPARACAO: +32.1 s
+  último ACK de reparação: +32.1 s (duração desde MORTA: 2.1 s)
+  chunks reparados: 3 (cópias confirmadas: 3)
+
+== 5. Zero-knowledge ==
+Textos de registos com mais de 8 caracteres procurados: 95
+Ficheiros das réplicas analisados: 38
+Ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+Sem eventos INTEGRIDADE nem POSSE_FALHOU.
+
+Relatorio gravado em lider/relatorio-arquivo.txt
