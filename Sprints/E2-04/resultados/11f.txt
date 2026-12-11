@@ -1,0 +1,46 @@
+ArquivoCheck — líder: /root/ens/r/11f/lider | réplicas: A, B, C, D | R=3
+
+== 1. Durabilidade ==
+registos.log final: 300 registos (LSN 1..300)
+(sem execução de referência em lider/referencia; compara-se só a continuidade do log final)
+LSN em falta no log final: nenhum
+
+== 2. Replicação final ==
+Chunks no catálogo: 10
+Chunks com menos de R cópias (de facto): 4
+Chunks com exatamente R cópias (de facto): 6
+Chunks com mais de R cópias (de facto): 0
+Chunks em que o catálogo difere das pastas: 4
+Chunks nas réplicas que o catálogo não conhece: 0
+Cópias com hash diferente do chunkId (adulteradas): 2
+  69ee1b133e60 LSN 1-32: de facto [A, C] | catálogo [A, C, D]  <- DIFERENTE
+  c5a8964f1c6c LSN 33-64: de facto [A, C, D] | catálogo [A, C, D]
+  cf747a570665 LSN 65-96: de facto [A, C, D] | catálogo [A, C, D]
+  cb7913f7adf9 LSN 97-128: de facto [A, C, D] | catálogo [A, C, D]
+  fa15a6d515da LSN 129-160: de facto [A, B, D] | catálogo [A, B, D]
+  8353f3e7702a LSN 161-192: de facto [A, C, D] | catálogo [A, C, D]
+  de9ff62e0a95 LSN 193-224: de facto [A, C, D] | catálogo [A, C, D]
+  9f982acfd6bf LSN 225-256: de facto [A, C] | catálogo [A, B, C]  <- DIFERENTE  (cópias com hash errado: [B])
+  4e533ec40a80 LSN 257-288: de facto [A, C] | catálogo [A, C, D]  <- DIFERENTE
+  39f607726d46 LSN 289-300: de facto [A] | catálogo [A, C, D]  <- DIFERENTE  (cópias com hash errado: [C])
+
+== 3. Ocupação ==
+A      usados    655520 B | quota   8388608 B |   7.81 % | recusas QUOTA: 0
+B      usados    139296 B | quota   2097152 B |   6.64 % | recusas QUOTA: 0
+C      usados    626832 B | quota   4194304 B |  14.94 % | recusas QUOTA: 0
+D      usados    417888 B | quota   6291456 B |   6.64 % | recusas QUOTA: 0
+Ocupação média 9.01 % | desvio-padrão 3.46 pontos percentuais
+
+== 4. Reparações ==
+(sem falhas.txt)
+
+== 5. Zero-knowledge ==
+Textos de registos com mais de 8 caracteres procurados: 300
+Ficheiros das réplicas analisados: 77
+Ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+C          INTEGRIDADE: 0 | POSSE_FALHOU: 1
+  1796579025523 POSSE_FALHOU 4e533ec40a8012a8a6351f735b898fb4bd45c48a2eb6c90b14d5b84681309417;C;sem-resposta
+
+Relatorio gravado em lider/relatorio-arquivo.txt

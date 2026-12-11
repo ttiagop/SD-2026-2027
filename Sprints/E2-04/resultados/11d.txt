@@ -1,0 +1,53 @@
+ArquivoCheck — líder: /root/ens/r/11d/lider | réplicas: A, B, C, D, E | R=3
+
+== 1. Durabilidade ==
+registos.log final: 500 registos (LSN 1..500)
+(sem execução de referência em lider/referencia; compara-se só a continuidade do log final)
+LSN em falta no log final: nenhum
+
+== 2. Replicação final ==
+Chunks no catálogo: 17
+Chunks com menos de R cópias (de facto): 0
+Chunks com exatamente R cópias (de facto): 17
+Chunks com mais de R cópias (de facto): 0
+Chunks em que o catálogo difere das pastas: 0
+Chunks nas réplicas que o catálogo não conhece: 0
+Cópias com hash diferente do chunkId (adulteradas): 0
+  245707924d05 LSN 1-32: de facto [A, C, D] | catálogo [A, C, D]
+  e3070443279c LSN 33-64: de facto [A, C, D] | catálogo [A, C, D]
+  ae614ab1d9c1 LSN 65-96: de facto [A, C, D] | catálogo [A, C, D]
+  03a46039b79b LSN 97-128: de facto [A, C, D] | catálogo [A, C, D]
+  f0f3e0220d53 LSN 129-160: de facto [A, C, D] | catálogo [A, C, D]
+  c35af5cc5733 LSN 161-192: de facto [A, C, D] | catálogo [A, C, D]
+  34cd723d6176 LSN 193-224: de facto [A, C, D] | catálogo [A, C, D]
+  905ff2473665 LSN 225-256: de facto [A, C, D] | catálogo [A, C, D]
+  074d42a53ba9 LSN 257-288: de facto [A, C, D] | catálogo [A, C, D]
+  03d344bbfa71 LSN 289-300: de facto [A, C, D] | catálogo [A, C, D]
+  37afd83cc9cb LSN 301-332: de facto [A, D, E] | catálogo [A, D, E]
+  61642dc870e3 LSN 333-364: de facto [B, D, E] | catálogo [B, D, E]
+  ff5e7fac4a44 LSN 365-396: de facto [B, C, E] | catálogo [B, C, E]
+  eab61bf98fdf LSN 397-428: de facto [A, C, E] | catálogo [A, C, E]
+  3ae9190e3939 LSN 429-460: de facto [C, D, E] | catálogo [C, D, E]
+  b21842b094c2 LSN 461-492: de facto [A, D, E] | catálogo [A, D, E]
+  aeca7436ebbe LSN 493-500: de facto [B, C, E] | catálogo [B, C, E]
+
+== 3. Ocupação ==
+A      usados    864464 B | quota   8388608 B |  10.31 % | recusas QUOTA: 0
+B      usados    159792 B | quota   2097152 B |   7.62 % | recusas QUOTA: 0
+C      usados    884960 B | quota   4194304 B |  21.10 % | recusas QUOTA: 0
+D      usados    934112 B | quota   6291456 B |  14.85 % | recusas QUOTA: 0
+E      usados    438384 B | quota  10485760 B |   4.18 % | recusas QUOTA: 0
+Ocupação média 11.61 % | desvio-padrão 5.89 pontos percentuais
+
+== 4. Reparações ==
+(sem falhas.txt)
+
+== 5. Zero-knowledge ==
+Textos de registos com mais de 8 caracteres procurados: 500
+Ficheiros das réplicas analisados: 127
+Ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+Sem eventos INTEGRIDADE nem POSSE_FALHOU.
+
+Relatorio gravado em lider/relatorio-arquivo.txt

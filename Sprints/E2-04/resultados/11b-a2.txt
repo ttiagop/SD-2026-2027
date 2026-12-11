@@ -1,0 +1,130 @@
+ArquivoCheck — líder: /root/ens/r/11b-a2/lider | réplicas: A, B, C, D | R=3
+
+== 1. Durabilidade ==
+registos.log final: 1600 registos (LSN 1..1600)
+(sem execução de referência em lider/referencia; compara-se só a continuidade do log final)
+LSN em falta no log final: nenhum
+
+== 2. Replicação final ==
+Chunks no catálogo: 95
+Chunks com menos de R cópias (de facto): 11
+Chunks com exatamente R cópias (de facto): 84
+Chunks com mais de R cópias (de facto): 0
+Chunks em que o catálogo difere das pastas: 0
+Chunks nas réplicas que o catálogo não conhece: 0
+Cópias com hash diferente do chunkId (adulteradas): 0
+  66de8011983c LSN 1-17: de facto [A, C, D] | catálogo [A, C, D]
+  3d3d4f22a301 LSN 18-34: de facto [A, C, D] | catálogo [A, C, D]
+  5db962ddece9 LSN 35-51: de facto [A, C, D] | catálogo [A, C, D]
+  5325ddfe9289 LSN 52-68: de facto [A, C, D] | catálogo [A, C, D]
+  6dd455379489 LSN 69-85: de facto [A, C, D] | catálogo [A, C, D]
+  d047ad275952 LSN 86-102: de facto [B, C, D] | catálogo [B, C, D]
+  246c3ce86c60 LSN 103-119: de facto [A, C, D] | catálogo [A, C, D]
+  b1a02f9a4640 LSN 120-136: de facto [A, B, C] | catálogo [A, B, C]
+  5e563afccac3 LSN 137-153: de facto [A, C, D] | catálogo [A, C, D]
+  4e3ef42d7eb3 LSN 154-170: de facto [A, C, D] | catálogo [A, C, D]
+  d942c2971be4 LSN 171-187: de facto [A, B, D] | catálogo [A, B, D]
+  da7dbc7ffc76 LSN 188-204: de facto [A, B, D] | catálogo [A, B, D]
+  814fe74b620f LSN 205-221: de facto [A, C, D] | catálogo [A, C, D]
+  90cf5cccd3cd LSN 222-238: de facto [A, B, D] | catálogo [A, B, D]
+  f5cfb3475545 LSN 239-255: de facto [A, B, C] | catálogo [A, B, C]
+  a9554753e988 LSN 256-272: de facto [A, C, D] | catálogo [A, C, D]
+  71ca7aad97da LSN 273-289: de facto [A, B, D] | catálogo [A, B, D]
+  9fb4adc83f42 LSN 290-306: de facto [A, C, D] | catálogo [A, C, D]
+  92117f8233ca LSN 307-323: de facto [A, C, D] | catálogo [A, C, D]
+  c9af5c6eb28a LSN 324-340: de facto [A, C, D] | catálogo [A, C, D]
+  595ed256dbb0 LSN 341-357: de facto [A, C, D] | catálogo [A, C, D]
+  ae1adb66c169 LSN 358-374: de facto [A, C, D] | catálogo [A, C, D]
+  d62ed7257b70 LSN 375-391: de facto [A, C, D] | catálogo [A, C, D]
+  2ec42b6b036f LSN 392-408: de facto [A, C, D] | catálogo [A, C, D]
+  ac5060b88d4c LSN 409-425: de facto [A, C, D] | catálogo [A, C, D]
+  135b7e7102bf LSN 426-442: de facto [A, C, D] | catálogo [A, C, D]
+  e65dcedb80a1 LSN 443-459: de facto [A, C, D] | catálogo [A, C, D]
+  ed54171837a1 LSN 460-476: de facto [A, C, D] | catálogo [A, C, D]
+  2e40a7444c66 LSN 477-493: de facto [A, C, D] | catálogo [A, C, D]
+  eae8b95364e1 LSN 494-510: de facto [A, C, D] | catálogo [A, C, D]
+  7de398efc808 LSN 511-527: de facto [A, C, D] | catálogo [A, C, D]
+  9dc4977c5edb LSN 528-544: de facto [A, C, D] | catálogo [A, C, D]
+  1e2a64cb53f5 LSN 545-561: de facto [A, C, D] | catálogo [A, C, D]
+  9a180b68ca13 LSN 562-578: de facto [A, C, D] | catálogo [A, C, D]
+  200b3c763283 LSN 579-595: de facto [A, C, D] | catálogo [A, C, D]
+  bd0ff10990d2 LSN 596-612: de facto [A, C, D] | catálogo [A, C, D]
+  6c03ef856008 LSN 613-629: de facto [A, C, D] | catálogo [A, C, D]
+  f9e652a8dfdb LSN 630-646: de facto [A, C, D] | catálogo [A, C, D]
+  0bfff935322b LSN 647-663: de facto [A, C, D] | catálogo [A, C, D]
+  548390df0779 LSN 664-680: de facto [A, B, D] | catálogo [A, B, D]
+  6ac520344b04 LSN 681-697: de facto [A, B, C] | catálogo [A, B, C]
+  b1a0373b68a0 LSN 698-714: de facto [A, B, C] | catálogo [A, B, C]
+  a2a7f7a29afd LSN 715-731: de facto [A, C, D] | catálogo [A, C, D]
+  dae9b6eebafd LSN 732-748: de facto [A, B, D] | catálogo [A, B, D]
+  9470cbc15223 LSN 749-765: de facto [A, C, D] | catálogo [A, C, D]
+  dcfb4cdb9f3d LSN 766-782: de facto [A, B, D] | catálogo [A, B, D]
+  e801aea44ecf LSN 783-799: de facto [A, B, D] | catálogo [A, B, D]
+  076443d23c68 LSN 800-816: de facto [A, B, D] | catálogo [A, B, D]
+  5218d0f0cb83 LSN 817-833: de facto [A, C, D] | catálogo [A, C, D]
+  b8252f535b59 LSN 834-850: de facto [A, B, D] | catálogo [A, B, D]
+  e05295d2922f LSN 851-867: de facto [A, B, D] | catálogo [A, B, D]
+  5dc276171ddd LSN 868-884: de facto [A, C, D] | catálogo [A, C, D]
+  1a122ef7f540 LSN 885-901: de facto [A, C, D] | catálogo [A, C, D]
+  ad02d82e6578 LSN 902-918: de facto [A, C, D] | catálogo [A, C, D]
+  4076776aa883 LSN 919-935: de facto [A, B, D] | catálogo [A, B, D]
+  a8fd2ef4e679 LSN 936-952: de facto [A, B, D] | catálogo [A, B, D]
+  24e1c9a5f1d2 LSN 953-969: de facto [A, C, D] | catálogo [A, C, D]
+  4c89166b177a LSN 970-986: de facto [A, C, D] | catálogo [A, C, D]
+  e6b6e6f7802e LSN 987-1003: de facto [A, C, D] | catálogo [A, C, D]
+  b45eb800fd3e LSN 1004-1020: de facto [A, C, D] | catálogo [A, C, D]
+  4657621800f0 LSN 1021-1037: de facto [A, C, D] | catálogo [A, C, D]
+  889298d03472 LSN 1038-1054: de facto [A, C, D] | catálogo [A, C, D]
+  cd612e32ebba LSN 1055-1071: de facto [A, B, D] | catálogo [A, B, D]
+  2cd4da60a273 LSN 1072-1088: de facto [A, B, D] | catálogo [A, B, D]
+  d415135e9918 LSN 1089-1105: de facto [A, C, D] | catálogo [A, C, D]
+  94d67109dc27 LSN 1106-1122: de facto [A, C, D] | catálogo [A, C, D]
+  a3305e9994fb LSN 1123-1139: de facto [A, B, D] | catálogo [A, B, D]
+  fc00b6f8ced8 LSN 1140-1156: de facto [A, C, D] | catálogo [A, C, D]
+  97f1c14f7a82 LSN 1157-1173: de facto [A, B, D] | catálogo [A, B, D]
+  eb39b5027b98 LSN 1174-1190: de facto [A, B, D] | catálogo [A, B, D]
+  92ed8a66b1f8 LSN 1191-1207: de facto [A, B, D] | catálogo [A, B, D]
+  36d675e02871 LSN 1208-1224: de facto [A, C, D] | catálogo [A, C, D]
+  f8c155c88670 LSN 1225-1241: de facto [A, C, D] | catálogo [A, C, D]
+  ce246d06b650 LSN 1242-1258: de facto [A, B, D] | catálogo [A, B, D]
+  d8e1455feb47 LSN 1259-1275: de facto [A, C, D] | catálogo [A, C, D]
+  74d659d52fbb LSN 1276-1292: de facto [A, B, D] | catálogo [A, B, D]
+  a8305eb978bd LSN 1293-1309: de facto [A, B, D] | catálogo [A, B, D]
+  6911fcc6aad4 LSN 1310-1326: de facto [A, B, D] | catálogo [A, B, D]
+  6f1981d96ed7 LSN 1327-1343: de facto [A, C, D] | catálogo [A, C, D]
+  83ed1601cf45 LSN 1344-1360: de facto [A, C, D] | catálogo [A, C, D]
+  0f288bfbdfdc LSN 1361-1377: de facto [A, C, D] | catálogo [A, C, D]
+  000a46723c7c LSN 1378-1394: de facto [A, C, D] | catálogo [A, C, D]
+  78c815260f16 LSN 1395-1411: de facto [A, B, D] | catálogo [A, B, D]
+  cac68d255202 LSN 1412-1428: de facto [A, D] | catálogo [A, D]
+  ae0c97d33860 LSN 1429-1445: de facto [A, D] | catálogo [A, D]
+  9ef0f2c3a0a7 LSN 1446-1462: de facto [A, D] | catálogo [A, D]
+  861b13649075 LSN 1463-1479: de facto [A, D] | catálogo [A, D]
+  97d2b21e7fba LSN 1480-1496: de facto [A, D] | catálogo [A, D]
+  551dfb1c84c0 LSN 1497-1513: de facto [A, D] | catálogo [A, D]
+  7196262d0d9a LSN 1514-1530: de facto [A, D] | catálogo [A, D]
+  1bf74895f185 LSN 1531-1547: de facto [A, D] | catálogo [A, D]
+  608a79a6ff13 LSN 1548-1564: de facto [A, D] | catálogo [A, D]
+  6120fd431b4f LSN 1565-1581: de facto [A, D] | catálogo [A, D]
+  b3a75a08d1b7 LSN 1582-1598: de facto [A] | catálogo [A]
+  26759f9c233a LSN 1599-1600: de facto [A, C, D] | catálogo [A, C, D]
+
+== 3. Ocupação ==
+A      usados   6485472 B | quota   8388608 B |  77.31 % | recusas QUOTA: 0
+B      usados   2019792 B | quota   2097152 B |  96.31 % | recusas QUOTA: 0
+C      usados   4117440 B | quota   4194304 B |  98.17 % | recusas QUOTA: 0
+D      usados   6206880 B | quota   6291456 B |  98.66 % | recusas QUOTA: 0
+Ocupação média 92.61 % | desvio-padrão 8.88 pontos percentuais
+
+== 4. Reparações ==
+(sem falhas.txt)
+
+== 5. Zero-knowledge ==
+Textos de registos com mais de 8 caracteres procurados: 400
+Ficheiros das réplicas analisados: 566
+Ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+Sem eventos INTEGRIDADE nem POSSE_FALHOU.
+
+Relatorio gravado em lider/relatorio-arquivo.txt

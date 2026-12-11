@@ -1,0 +1,22 @@
+/target/
+.env
+.env.*
+master.key
+master.key.*
+registos.log
+eventos-lider.txt
+selados/
+replicas.txt
+replicas.txt.tmp
+catalogo.txt
+catalogo.txt.tmp
+# E2-04
+desafios.txt
+desafios-usados.txt
+manifesto-versao.txt
+manifesto-versao.txt.tmp
+registos.log.tmp
+referencia/
+relatorio-arquivo.txt
+falhas.txt
+lider.out

@@ -1,0 +1,42 @@
+ArquivoCheck — líder: /root/ens/r/F4-controlo/lider | réplicas: A, B, C, D | R=3
+
+== 1. Durabilidade ==
+registos.log final: 200 registos (LSN 1..200)
+(sem execução de referência em lider/referencia; compara-se só a continuidade do log final)
+LSN em falta no log final: nenhum
+
+== 2. Replicação final ==
+Chunks no catálogo: 7
+Chunks com menos de R cópias (de facto): 0
+Chunks com exatamente R cópias (de facto): 7
+Chunks com mais de R cópias (de facto): 0
+Chunks em que o catálogo difere das pastas: 0
+Chunks nas réplicas que o catálogo não conhece: 0
+Cópias com hash diferente do chunkId (adulteradas): 0
+  1d0d8f04197c LSN 1-32: de facto [A, C, D] | catálogo [A, C, D]
+  83e8293e92a2 LSN 33-64: de facto [A, C, D] | catálogo [A, C, D]
+  0ed9e1f48444 LSN 65-96: de facto [A, B, D] | catálogo [A, B, D]
+  48a9208fd2bd LSN 97-128: de facto [A, B, D] | catálogo [A, B, D]
+  53c0402dcf3e LSN 129-160: de facto [A, C, D] | catálogo [A, C, D]
+  e2b345a56709 LSN 161-192: de facto [A, B, C] | catálogo [A, B, C]
+  27797f8f9c7f LSN 193-200: de facto [A, C, D] | catálogo [A, C, D]
+
+== 3. Ocupação ==
+A      usados    438384 B | quota   8388608 B |   5.23 % | recusas QUOTA: 0
+B      usados    208944 B | quota   2097152 B |   9.96 % | recusas QUOTA: 0
+C      usados    299088 B | quota   4194304 B |   7.13 % | recusas QUOTA: 0
+D      usados    368736 B | quota   6291456 B |   5.86 % | recusas QUOTA: 0
+Ocupação média 7.05 % | desvio-padrão 1.82 pontos percentuais
+
+== 4. Reparações ==
+(sem falhas.txt)
+
+== 5. Zero-knowledge ==
+Textos de registos com mais de 8 caracteres procurados: 200
+Ficheiros das réplicas analisados: 62
+Ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+Sem eventos INTEGRIDADE nem POSSE_FALHOU.
+
+Relatorio gravado em lider/relatorio-arquivo.txt

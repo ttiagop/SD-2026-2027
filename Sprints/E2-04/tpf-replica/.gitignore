@@ -1,0 +1,5 @@
+/target/
+dados-*/
+eventos-*.txt
+# E2-04
+replica.out

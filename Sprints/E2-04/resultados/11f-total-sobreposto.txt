@@ -1,0 +1,53 @@
+ArquivoCheck — líder: /root/ens/r/11f-total/lider | réplicas: A, B, C, D | R=3
+
+== 1. Durabilidade ==
+registos.log final: 268 registos (LSN 33..300)
+registos.log de referência: 300 registos (LSN 1..300)
+LSN em falta, nunca selados (chunk aberto): 0
+LSN em falta, selados sem DURAVEL (à espera de ACK): 0
+LSN em falta de chunks DURAVEL (registos duráveis perdidos): 32 [1-32]
+LSN com conteúdo diferente do de referência: 0
+=> registos duráveis perdidos: 32
+
+== 2. Replicação final ==
+Chunks no catálogo: 10
+Chunks com menos de R cópias (de facto): 1
+Chunks com exatamente R cópias (de facto): 9
+Chunks com mais de R cópias (de facto): 0
+Chunks em que o catálogo difere das pastas: 0
+Chunks nas réplicas que o catálogo não conhece: 0
+Cópias com hash diferente do chunkId (adulteradas): 0
+  3fe742eb3939 LSN 1-32: de facto [] | catálogo []
+  54b14e200991 LSN 33-64: de facto [A, B, D] | catálogo [A, B, D]
+  cbe99bd201fa LSN 65-96: de facto [A, C, D] | catálogo [A, C, D]
+  636a79480587 LSN 97-128: de facto [A, C, D] | catálogo [A, C, D]
+  f563261a6de7 LSN 129-160: de facto [A, C, D] | catálogo [A, C, D]
+  7f245318a04e LSN 161-192: de facto [A, C, D] | catálogo [A, C, D]
+  026532e0462b LSN 193-224: de facto [A, B, C] | catálogo [A, B, C]
+  e1329f311545 LSN 225-256: de facto [A, C, D] | catálogo [A, C, D]
+  6b64239ca1e7 LSN 257-288: de facto [A, C, D] | catálogo [A, C, D]
+  e85e25e28902 LSN 289-300: de facto [A, C, D] | catálogo [A, C, D]
+
+== 3. Ocupação ==
+A      usados    585872 B | quota   8388608 B |   6.98 % | recusas QUOTA: 0
+B      usados    139296 B | quota   2097152 B |   6.64 % | recusas QUOTA: 0
+C      usados    516224 B | quota   4194304 B |  12.31 % | recusas QUOTA: 0
+D      usados    516224 B | quota   6291456 B |   8.21 % | recusas QUOTA: 0
+Ocupação média 8.53 % | desvio-padrão 2.25 pontos percentuais
+
+== 4. Reparações ==
+(sem falhas.txt)
+
+== 5. Zero-knowledge ==
+Textos de registos com mais de 8 caracteres procurados: 300
+Ficheiros das réplicas analisados: 76
+Ocorrências de texto em claro: 0
+
+== 6. Integridade ==
+B          INTEGRIDADE: 1 | POSSE_FALHOU: 0
+C          INTEGRIDADE: 1 | POSSE_FALHOU: 1
+  1796579328267 POSSE_FALHOU 026532e0462b6d38dd8951271730ce344743d1b881dbbf916dc9b9590ffa8254;C;resposta-errada
+  1796579349008 INTEGRIDADE 3fe742eb39393d8d14495261941aa1e0a240855ae184e7c7013b9d36bec9f27c;C;hash
+  1796579349086 INTEGRIDADE 3fe742eb39393d8d14495261941aa1e0a240855ae184e7c7013b9d36bec9f27c;B;hash
+
+Relatorio gravado em lider/relatorio-arquivo.txt
